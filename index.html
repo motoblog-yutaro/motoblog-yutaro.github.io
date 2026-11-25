@@ -92,7 +92,7 @@ td .cat{display:inline-block;font-size:10px;font-weight:700;color:var(--olive);b
 td a{text-decoration:none;border-bottom:1px solid var(--line)}
 /* menu */
 .menu{display:grid;grid-template-columns:1fr;gap:10px}
-@media(min-width:640px){.menu{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:640px){.menu{grid-template-columns:repeat(2,minmax(0,1fr))}.mi.wide{grid-column:1/-1}}
 .mi{border:1px solid var(--line);padding:14px 16px;border-radius:2px;background:#fff8;display:grid;grid-template-columns:30px minmax(0,1fr);gap:8px}
 .mi .n{font-family:var(--f-en);font-style:italic;font-size:20px;color:var(--brown);line-height:1.2}
 .mi b{display:block;font-size:15px}
@@ -252,11 +252,12 @@ h+='</div><div class="honest"><b>'+(D.subs<1000?'正直にお伝えすること'
 /* gallery */
 if(D.photos&&D.photos.length){h+='<section><div class="sh"><span class="no">03 — Gallery</span><h2>商品を「着た姿・使う姿」で美しく残せます</h2><small>作例・FUJIFILM X-T5 で撮影</small></div><div class="photos" id="photos"></div><p class="more" id="morep" hidden><button type="button" class="moreb" id="moreb"></button></p></section>'}
 /* 04 menu */
-h+='<section><div class="sh"><span class="no">04 — Menu</span><h2>動画・写真・SNSでご紹介できます</h2></div><div class="menu">';
+h+='<section><div class="sh"><span class="no">04 — Menu</span><h2><span style="display:inline-block">動画・写真・商品モデル・SNSで、</span><span style="display:inline-block">お手伝いできます</span></h2></div><div class="menu">';
 h+='<div class="mi"><span class="n">i</span><div><b>長期使用レビュー動画</b><span>数か月しっかり使ってから、良い点・気になる点を正直にお伝えします</span></div></div>';
 h+='<div class="mi"><span class="n">ii</span><div><b>取り付け・使い方の動画</b><span>DIYでの取り付けを、工具・手順・かかった時間まで丁寧に</span></div></div>';
 h+='<div class="mi"><span class="n">iii</span><div><b>着用・使用写真の撮影</b><span>R nineTと合わせた、クラシックな雰囲気の写真をお渡しすることもできます</span></div></div>';
 h+='<div class="mi"><span class="n">iv</span><div><b>X・Instagramでの写真投稿</b><span>撮影した写真と一緒に、SNSでもご紹介します</span></div></div>';
+h+='<div class="mi wide"><span class="n">v</span><div><b>商品モデル（顔出しなし）</b><span>ウェア・ヘルメット・グローブ・ブーツなどを私が着用し、R nineTと一緒に撮影します（顔は写しません）。撮影した写真は、企業様の広告・SNS・ECサイトでもお使いいただけます。</span></div></div>';
 h+='</div></section>';
 /* 06 flow */
 h+='<section><div class="sh"><span class="no">05 — Flow</span><h2>4ステップで、公開後の反応までお伝えします</h2></div><div class="flow">';
@@ -264,10 +265,10 @@ h+='<div class="fl"><span class="s">Step 1</span><b>メールでご相談</b><sp
 h+='<div class="fl"><span class="s">Step 2</span><b>実際に使う</b><span>ツーリングや普段使いで、じっくり試します</span></div>';
 h+='<div class="fl"><span class="s">Step 3</span><b>動画・写真を公開</b><span>事実関係をご確認いただいてから、「PR」を表示して公開します</span></div>';
 h+='<div class="fl"><span class="s">Step 4</span><b>結果のご報告</b><span>再生数・コメントなど、公開後の反応をお伝えします</span></div>';
-h+='</div><p class="promise">提供品・ご依頼の動画には、必ず「PR（プロモーションを含む）」を表示します。内容は正直なレビューとしてお伝えするので、見ている人の信頼を損ないません。</p><div class="terms"><b>ご依頼について</b><ul><li>商品のご提供だけでも大丈夫です。お気軽にどうぞ。</li><li>使う期間や公開の時期は、商品に合わせて一緒に決めましょう。</li><li>撮った写真は、貴社のWebサイトやSNSでも使っていただけます。</li><li>公開前に動画をお送りするので、商品名や仕様など事実の確認をお願いします。感想は、使ってみて感じたことをそのままお伝えします。</li><li>有償でのご依頼は、内容をうかがってから一緒に相談して決めさせてください。</li></ul></div></section>';
+h+='</div><p class="promise">提供品・ご依頼の動画には、必ず「PR（プロモーションを含む）」を表示します。内容は正直なレビューとしてお伝えするので、見ている人の信頼を損ないません。</p><div class="terms"><b>ご依頼について</b><ul><li>商品レビューは、商品のご提供のみでもご相談いただけます。</li><li>商品モデル（顔出しなし）の撮影は有償です。料金はご相談のうえ、お見積りします。</li><li>使う期間や公開の時期は、商品に合わせて一緒に決めましょう。</li><li>撮影した写真は、企業様の広告・SNS・ECサイトでもお使いいただけます。</li><li>公開前に動画をお送りするので、商品名や仕様など事実の確認をお願いします。感想は、使ってみて感じたことをそのままお伝えします。</li><li>有償でのご依頼は、内容をうかがってから一緒に相談して決めさせてください。</li></ul></div></section>';
 h+='</div>';
 /* contact */
-h+='<footer class="contact" id="contact"><div class="mk">Contact</div><h2><span style="display:inline-block">まずは、</span><span style="display:inline-block">お気軽に</span><span style="display:inline-block">ご相談ください</span></h2><p>商品のご提供・撮影・レビューのご依頼をお待ちしています。</p><div class="cbox">';
+h+='<footer class="contact" id="contact"><div class="mk">Contact</div><h2><span style="display:inline-block">まずは、</span><span style="display:inline-block">お気軽に</span><span style="display:inline-block">ご相談ください</span></h2><p>商品のご提供・レビュー・写真撮影・商品モデルのご依頼をお待ちしています。</p><div class="cbox">';
 h+='<div class="crow"><span>メール</span><b>'+esc(D.contact||"")+'</b><button class="copy" id="cp" type="button">コピー</button></div>';
 h+='<div class="crow"><span>YouTube</span><a href="https://www.youtube.com/@motoblog-yutaro">@motoblog-yutaro</a></div>';
 if(xx.handle)h+='<div class="crow"><span>X</span><a href="https://x.com/'+esc(xx.handle)+'">@'+esc(xx.handle)+'</a></div>';
