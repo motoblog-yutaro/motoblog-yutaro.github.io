@@ -229,7 +229,7 @@ body.lock{overflow:hidden}
 .terms li{position:relative;padding:10px 0 10px 22px;font-size:15px;line-height:1.8;border-bottom:1px solid var(--line2)}
 .terms li:last-child{border-bottom:0}
 .terms li::before{content:"";position:absolute;left:2px;top:22px;width:7px;height:7px;border-radius:50%;background:#8E969C}
-@media screen and (max-width:899px){.terms{grid-template-columns:1fr}}
+@media screen and (max-width:899px){.terms{grid-template-columns:1fr;gap:18px}}
 
 /* 連絡先 */
 .contact{position:relative;color:var(--on-dark);background:var(--dark);overflow:hidden}
@@ -465,14 +465,14 @@ h+='<li class="fl rv"><span class="n">1</span><b>メールでご相談</b><p>商
 h+='<li class="fl rv"><span class="n">2</span><b>実際に使う</b><p>ツーリングや普段使いで、じっくり試します。</p></li>';
 h+='<li class="fl rv"><span class="n">3</span><b>動画・写真を公開</b><p>公開前に内容をご確認いただき、PR表記をつけて公開します。</p></li>';
 h+='<li class="fl rv"><span class="n">4</span><b>結果のご報告</b><p>再生数・コメントなど、公開後の反応をお伝えします。</p></li>';
-h+='</ol><div class="terms rv"><div><h3>ご依頼について</h3><p class="pr">提供品・ご依頼の動画には、必ず<b class="nb">PR（プロモーションを含む）</b>を表示します。内容は正直なレビューとしてお伝えするので、見ている人の信頼を損ないません。</p></div><ul>';
-h+='<li>商品レビューは、商品のご提供のみでもご相談いただけます。</li><li>商品モデル（顔出しなし）の撮影など有償のご依頼は、内容をうかがってからお見積りします。</li><li>使う期間や公開の時期は、商品に合わせて一緒に決めましょう。</li><li>公開前のご確認は、商品名や仕様などの事実についてお願いしています。感想は、使って感じたことをそのままお伝えします。</li>';
+h+='</ol><div class="terms rv"><div><h3>ご依頼について</h3><p class="pr">提供品・ご依頼の動画には、必ず<b class="nb">PR（プロモーションを含む）</b>を表示します。感想は正直にお伝えするので、見ている人に信頼されるご紹介になります。</p></div><ul>';
+h+='<li>商品レビューは、商品のご提供のみでもご相談いただけます。</li><li>商品モデル（顔出しなし）の撮影など有償のご依頼は、内容をうかがってからお見積りします。</li><li>使う期間や公開の時期は、商品に合わせて一緒に決めましょう。</li><li>公開前のご確認は、商品名や仕様などの事実についてお願いしています。</li>';
 h+='</ul></div></div></section>';
 
 /* 連絡先 */
 var mail=D.contact||"";
 h+='<footer class="contact" id="contact">'+im("img/p_sunset.jpg","",1458,1800)+'<div class="wrap"><div class="rv"><span class="kick">Contact</span><h2 class="h2"><span class="nb">まずは、</span><span class="nb">お気軽に</span><span class="nb">ご相談ください</span></h2><p class="lead"><span class="nb">商品のご提供・レビュー・写真撮影・</span><span class="nb">商品モデルのご依頼をお待ちしています。</span></p>';
-h+='<div class="btns cbtns"><a class="btn" href="mailto:'+esc(mail)+'?subject='+encodeURIComponent("お仕事のご相談（媒体資料より）")+'">メールで相談する</a><button type="button" class="btn2 pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>PDFで保存</button></div></div><div class="cbox rv">';
+h+='<div class="btns cbtns"><a class="btn" href="mailto:'+esc(mail)+'?subject='+encodeURIComponent("お仕事のご相談（媒体資料より）")+'&body='+encodeURIComponent("ゆう太郎様\n\n会社名：\nご担当者名：\n商品：\nご依頼の内容（レビュー動画・写真撮影・商品モデルなど）：\n公開のご希望時期：\n\n")+'">メールで相談する</a><button type="button" class="btn2 pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>PDFで保存</button></div></div><div class="cbox rv">';
 h+='<div class="crow"><span>メール</span><b>'+esc(mail)+'</b><button class="copy" id="cp" type="button">コピー</button></div>';
 h+='<div class="crow"><span>YouTube</span><a href="https://www.youtube.com/@motoblog-yutaro">@motoblog-yutaro</a></div>';
 if(xx.handle)h+='<div class="crow"><span>X</span><a href="https://x.com/'+esc(xx.handle)+'">@'+esc(xx.handle)+'</a></div>';
