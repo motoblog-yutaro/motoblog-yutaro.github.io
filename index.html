@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>ゆう太郎【motoblog】媒体資料</title>
 <meta name="claude:search" content="バイクのモトブログチャンネルの媒体資料（メディアキット）。登録者や視聴者の年齢層、強み、写真の作例、お受けできる仕事と依頼の流れ、連絡先を1ページで紹介する。クリーム色の紙にオリーブとブラウン、明朝の見出しと大きなバイクの写真で構成した落ち着いたデザイン。">
-<meta name="description" content="BMW R nineT Scrambler で走るモトブログ「ゆう太郎【motoblog】」の媒体資料。45〜64歳を中心とした大人のライダーに、長期使用レビューと写真で商品をお届けします。">
+<meta name="description" content="BMW R nineT Scrambler で走るモトブログ「ゆう太郎【motoblog】」の媒体資料。45〜64歳を中心とした大人のライダーに、使って確かめたレビューと写真で商品をお届けします。">
 <meta property="og:title" content="ゆう太郎【motoblog】媒体資料">
-<meta property="og:description" content="装備を自分で選ぶ大人のライダーに、使い込んだ本音で届けます。">
+<meta property="og:description" content="装備を自分で選ぶ大人のライダーに、使ってわかった本音で届けます。">
 <meta property="og:image" content="https://motoblog-yutaro.github.io/img/hero.jpg">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0E1110">
@@ -30,7 +30,7 @@
   --f-display:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif;
   --f-en:"Cormorant Garamond","Times New Roman",serif;
   --f-body:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",system-ui,sans-serif;
-  --wrap:1200px; --gut:clamp(20px,5vw,64px); --sec:clamp(80px,11vw,152px);
+  --wrap:1200px; --gut:clamp(20px,5vw,64px); --sec:clamp(48px,6.2vw,88px);
   --r-card:20px; --r-img:14px;
   --sh-card:inset 0 1px 0 #fff,0 0 0 1px rgba(18,20,19,.06),0 1px 2px rgba(18,20,19,.06),0 10px 20px -10px rgba(18,20,19,.14),0 34px 54px -34px rgba(18,20,19,.28);
   --sh-img:0 1px 2px rgba(0,0,0,.16),0 18px 34px -18px rgba(0,0,0,.42);
@@ -75,7 +75,7 @@ p,li,figcaption,em{text-wrap:pretty}
 .hero-ph{position:relative;grid-column:2;grid-row:1;overflow:hidden}
 .hero-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:46% 58%}
 .hero-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--dark) 0%,rgba(14,17,16,0) 22%)}
-.hero-tx{grid-column:1;grid-row:1;position:relative;z-index:1;display:flex;flex-direction:column;justify-content:flex-end;padding:120px clamp(24px,4vw,56px) clamp(48px,6vw,80px) max(var(--gut),calc((100vw - var(--wrap))/2 + var(--gut)))}
+.hero-tx{grid-column:1;grid-row:1;position:relative;z-index:1;display:flex;flex-direction:column;justify-content:flex-end;padding:120px clamp(24px,4vw,56px) clamp(32px,4vw,52px) max(var(--gut),calc((100vw - var(--wrap))/2 + var(--gut)))}
 .hero .kick{color:var(--gold-lt);font-size:21px}
 .hero h1{font-family:var(--f-display);font-weight:800;font-size:clamp(32px,3.5vw,54px);line-height:1.36;letter-spacing:.02em;margin:0 0 28px;margin-right:-6vw;text-shadow:0 2px 24px rgba(0,0,0,.35)}
 .hero p{margin:0 0 36px;font-size:15px;line-height:1.9;color:var(--on-dark2);max-width:26em}
@@ -115,17 +115,20 @@ p,li,figcaption,em{text-wrap:pretty}
 .about{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,6vw,96px);align-items:center}
 .about-ph img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:62% 50%;border-radius:var(--r-img);box-shadow:var(--sh-img)}
 .bikes{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:36px}
-.bike img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;box-shadow:var(--sh-img)}
+.bike img.pf{object-position:50% 82%}
+.bike img.pr{object-position:100% 50%}
+.bike img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px;box-shadow:var(--sh-img)}
 .bike b{display:block;font-family:var(--f-display);font-size:17px;margin-top:12px;line-height:1.4}
 .bike span{font-size:13px;color:var(--muted)}
 .spec{margin:28px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
 .spec li{display:grid;grid-template-columns:6.5em 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
 .spec li span{color:var(--muted);font-size:13px;padding-top:2px}
-@media screen and (max-width:899px){.about{grid-template-columns:1fr}.about-ph img{aspect-ratio:4/3}}
+@media screen and (max-width:899px){.about{grid-template-columns:1fr}.about-ph img{aspect-ratio:16/10}}
+@media screen and (max-width:599px){.about-ph img{aspect-ratio:16/9}.bikes{margin-top:24px;gap:12px}.bike b{font-size:15px;margin-top:8px}.spec{margin-top:20px}.spec li{padding:9px 0;font-size:14px}.menu-ph img{aspect-ratio:2/1}.mlist li{padding:16px 0}.mlist p{font-size:14px}.terms{padding:24px 20px;gap:16px}.terms li{font-size:14px;padding:8px 0 8px 20px}.terms li::before{top:19px}.terms .pr{font-size:14px}.lead{margin-top:16px}.honest{padding:20px}}
 
 /* 視聴者 */
 .alt{background:var(--bg)}
-.aud{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,96px);align-items:end;margin-top:clamp(40px,5vw,64px)}
+.aud{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,96px);align-items:end;margin-top:clamp(28px,3.6vw,44px)}
 .big{display:flex;gap:clamp(28px,4vw,56px);align-items:flex-end;flex-wrap:wrap}
 .big b{display:block;font-family:var(--f-display);font-weight:800;font-size:clamp(64px,8.4vw,112px);line-height:.95;color:var(--green-tx);letter-spacing:-.01em;font-variant-numeric:tabular-nums}
 .big b small{font-size:.32em;margin-left:4px}
@@ -148,7 +151,7 @@ p,li,figcaption,em{text-wrap:pretty}
 .plate img{width:100%;height:100%;object-fit:cover;object-position:50% 62%}
 
 /* 強み */
-.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px);margin-top:clamp(40px,5vw,64px)}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px);margin-top:clamp(28px,3.6vw,44px)}
 .wc{border-radius:var(--r-card);background:var(--card);box-shadow:var(--sh-card);overflow:hidden;display:flex;flex-direction:column;min-width:0;transition:transform .35s var(--ease)}
 .wc img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .wc .wb{padding:24px 26px 28px}
@@ -163,14 +166,14 @@ p,li,figcaption,em{text-wrap:pretty}
 .wc h3{font-family:var(--f-display);font-weight:800;font-size:22px;line-height:1.45;margin:10px 0}
 .wc p{margin:0;font-size:15px;line-height:1.85;color:var(--ink2)}
 .wc:hover{transform:translateY(-4px)}
-.honest{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 32px;align-items:baseline;margin-top:clamp(28px,3vw,40px);padding:26px clamp(22px,3vw,36px);border-radius:var(--r-card);background:var(--bg);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),inset 0 0 0 1px rgba(18,20,19,.07)}
+.honest{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 32px;align-items:baseline;margin-top:clamp(20px,2.4vw,28px);padding:26px clamp(22px,3vw,36px);border-radius:var(--r-card);background:var(--bg);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),inset 0 0 0 1px rgba(18,20,19,.07)}
 .honest b{font-family:var(--f-display);font-size:18px;color:var(--ink);white-space:nowrap}
 .honest p{margin:0;font-size:15px;line-height:1.9;color:var(--ink2)}
 @media screen and (max-width:899px){.why{grid-template-columns:1fr}.wc{display:grid;grid-template-columns:38% minmax(0,1fr)}.wc img{height:100%;aspect-ratio:auto}.wc .wb{padding:18px 18px 20px}.wc-num{aspect-ratio:auto;height:100%;min-height:180px}.wc-num b{font-size:56px}.wc h3{font-size:19px;margin:8px 0 6px}.wc p{font-size:14px}.honest{grid-template-columns:1fr}}
-@media screen and (max-width:519px){.wc{display:flex}.wc img{aspect-ratio:16/9;height:auto}.wc-num{aspect-ratio:16/9;height:auto}}
+@media screen and (max-width:519px){.wc{grid-template-columns:34% minmax(0,1fr)}.wc .wb{padding:14px 16px 16px}.wc h3{font-size:17px;margin:4px 0}.wc p{font-size:13px;line-height:1.75}.wc .k{font-size:15px}.wc-num{min-height:0;gap:6px;padding:0 6px}.wc-num::before{inset:7px;border-radius:7px}.wc-num b{font-size:40px}.wc-num span{font-size:10px;line-height:1.5;letter-spacing:0}}
 
 /* 写真 */
-.photos{display:flex;gap:clamp(8px,1.2vw,16px);align-items:flex-start;margin-top:clamp(40px,5vw,64px)}
+.photos{display:flex;gap:clamp(8px,1.2vw,16px);align-items:flex-start;margin-top:clamp(28px,3.6vw,44px)}
 .photos .col{flex:1;min-width:0;display:flex;flex-direction:column;gap:clamp(8px,1.2vw,16px)}
 .ph{display:block;padding:0;border:0;background:#E3E6E3;border-radius:10px;overflow:hidden;cursor:zoom-in;box-shadow:var(--sh-img);transition:transform .3s var(--ease)}
 .ph img{width:100%;height:auto;transition:transform .5s var(--ease)}
@@ -199,26 +202,26 @@ p,li,figcaption,em{text-wrap:pretty}
 body.lock{overflow:hidden}
 
 /* できること */
-.menu-g{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,96px);margin-top:clamp(40px,5vw,64px);align-items:start}
+.menu-g{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,96px);margin-top:clamp(28px,3.6vw,44px);align-items:start}
 .menu-ph{position:sticky;top:96px;margin:0}
 .menu-ph img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%;border-radius:var(--r-img);box-shadow:var(--sh-img)}
 .menu-ph figcaption{font-size:13px;color:var(--muted);margin-top:12px}
 .mlist{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
-.mlist li{padding:26px 0;border-bottom:1px solid var(--line)}
+.mlist li{padding:20px 0;border-bottom:1px solid var(--line)}
 .mlist b{display:block;font-family:var(--f-display);font-weight:800;font-size:clamp(19px,1.8vw,22px);line-height:1.45}
 .mlist p{margin:8px 0 0;font-size:15px;line-height:1.85;color:var(--ink2)}
 .mlist .tag{display:inline-block;margin-left:10px;vertical-align:3px;font-family:var(--f-body);font-size:12px;font-weight:700;color:var(--ink2);padding:2px 10px;border-radius:999px;background:var(--bg);box-shadow:inset 0 0 0 1px rgba(18,20,19,.14)}
 @media screen and (max-width:899px){.menu-g{grid-template-columns:1fr}.menu-ph{position:static}.menu-ph img{aspect-ratio:16/10}}
 
 /* 流れ */
-.flow{position:relative;list-style:none;padding:0;margin:clamp(40px,5vw,64px) 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.4vw,32px)}
+.flow{position:relative;list-style:none;padding:0;margin:clamp(28px,3.6vw,44px) 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.4vw,32px)}
 .flow::before{content:"";position:absolute;left:22px;right:22px;top:22px;height:0;border-top:1px solid var(--gold);box-shadow:0 3px 0 -2px var(--gold)}
 .fl{position:relative;min-width:0}
 .fl .n{position:relative;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-family:var(--f-en);font-style:italic;font-weight:600;font-size:22px;color:#fff;background:linear-gradient(#1F5A43,var(--green));box-shadow:inset 0 1px 0 rgba(255,255,255,.28),inset 0 0 0 2px var(--green),inset 0 0 0 3px var(--gold),0 0 0 6px var(--bg),0 8px 16px -6px rgba(15,59,42,.7)}
 .fl b{display:block;font-family:var(--f-display);font-weight:800;font-size:19px;line-height:1.45;margin-top:20px}
 .fl p{margin:6px 0 0;font-size:14px;line-height:1.85;color:var(--ink2)}
-@media screen and (max-width:899px){.flow{grid-template-columns:1fr;gap:28px}.flow::before{left:22px;right:auto;top:22px;bottom:22px;width:0;height:auto;border-top:0;border-left:1px solid var(--gold);box-shadow:3px 0 0 -2px var(--gold)}.fl{display:grid;grid-template-columns:46px minmax(0,1fr);column-gap:20px}.fl .n{grid-row:1/3}.fl b{margin-top:8px}}
-.terms{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,80px);margin-top:clamp(48px,6vw,80px);padding:clamp(26px,3.4vw,44px);border-radius:var(--r-card);background:var(--card);box-shadow:var(--sh-card)}
+@media screen and (max-width:899px){.flow{grid-template-columns:1fr;gap:18px}.flow::before{left:22px;right:auto;top:22px;bottom:22px;width:0;height:auto;border-top:0;border-left:1px solid var(--gold);box-shadow:3px 0 0 -2px var(--gold)}.fl{display:grid;grid-template-columns:46px minmax(0,1fr);column-gap:20px}.fl .n{grid-row:1/3}.fl b{margin-top:8px}}
+.terms{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,80px);margin-top:clamp(32px,4vw,52px);padding:clamp(26px,3.4vw,44px);border-radius:var(--r-card);background:var(--card);box-shadow:var(--sh-card)}
 .terms h3{font-family:var(--f-display);font-weight:800;font-size:22px;margin:0 0 12px;line-height:1.45}
 .terms .pr{margin:0;font-size:15px;line-height:1.9;color:var(--ink2)}
 .terms .pr b{color:var(--ink);font-weight:700}
@@ -245,8 +248,8 @@ body.lock{overflow:hidden}
 .copy{font:inherit;font-size:13px;font-weight:500;line-height:1.5;color:#fff;border:0;padding:6px 14px;border-radius:999px;cursor:pointer;background:linear-gradient(rgba(255,255,255,.22),rgba(255,255,255,.08));box-shadow:inset 0 1px 0 rgba(255,255,255,.4),inset 0 0 0 1px rgba(255,255,255,.14),0 6px 12px -6px #000}
 .copy:active{transform:translateY(1px)}
 .cbtns{margin-top:32px}
-@media screen and (max-width:599px){.cbox{padding:4px 20px}.crow{grid-template-columns:1fr auto;gap:2px 12px}.crow span{grid-column:1/-1}.contact::before{background:linear-gradient(180deg,rgba(10,13,12,.78) 0%,rgba(10,13,12,.92) 60%)}}
-.foot{font-size:13px;color:var(--muted);text-align:center;padding:28px var(--gut) calc(32px + env(safe-area-inset-bottom,0px));margin:0;background:var(--paper)}
+@media screen and (max-width:599px){.cbox{padding:4px 20px}.crow{grid-template-columns:1fr auto;gap:0 12px;padding:11px 0}.crow span{font-size:12px}.crow span{grid-column:1/-1}.contact::before{background:linear-gradient(180deg,rgba(10,13,12,.78) 0%,rgba(10,13,12,.92) 60%)}}
+.foot{font-size:12px;color:var(--muted);text-align:center;padding:20px var(--gut) calc(22px + env(safe-area-inset-bottom,0px));margin:0;background:var(--paper)}
 
 /* お知らせ（PDF保存できないとき） */
 .toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));z-index:60;transform:translate(-50%,16px);max-width:min(92vw,480px);padding:14px 20px;border-radius:16px;font-size:14px;line-height:1.7;color:var(--ink);background:linear-gradient(rgba(255,255,255,.94),rgba(255,255,255,.84));-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);box-shadow:inset 0 1px 0 #fff,0 0 0 1px rgba(18,20,19,.08),0 20px 40px -16px rgba(0,0,0,.45);opacity:0;visibility:hidden;transition:opacity .25s,transform .25s var(--ease),visibility 0s linear .25s}
@@ -275,6 +278,9 @@ body.lock{overflow:hidden}
 a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}.hero-ph img,.hero h1 .nb,.hero .kick,.hero p,.hero .btns{animation:none}.rv{opacity:1;transform:none;transition:none}.wc,.btn,.nav-cta,.moreb,.nav-in,.ph,.ph img,.lb,.toast{transition:none}.wc:hover,.btn:hover,.ph:hover img{transform:none}}
 
+/* スマホ：手順は2列、見出しは少し小さく */
+@media screen and (max-width:599px){.flow{grid-template-columns:1fr 1fr;gap:22px 16px}.flow::before{display:none}.fl{display:block}.fl .n{width:38px;height:38px;font-size:18px}.fl b{font-size:16px;margin-top:10px}.fl p{font-size:13px;line-height:1.7;margin-top:4px}.h2{font-size:26px}.kick{font-size:18px;margin-bottom:12px}}
+
 /* ダーク表示：同じ配色の夜 */
 @media screen and (prefers-color-scheme: dark){
   :root{--bg:#121514;--paper:#0C0E0D;--card:#181C1A;--ink:#EEF0EC;--ink2:#CDD2CE;--muted:#A0A7A2;--line:#2E3431;--line2:#252A27;--green-soft:#15261E;--green-tx:#F2F3F0;--kick:#D9BC7E;
@@ -297,7 +303,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
 /* PDF保存（印刷）用：A4縦。色はそのまま出す */
 @page{size:A4;margin:11mm 12mm}
 *{animation:none!important}
-.sig{padding:6mm 0 0}
 html,body{background:#fff!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 body{font-size:10pt;line-height:1.7;color:#121413}
 .nav,.plate,.more,.lb,.toast,.btns,.copy,.chip{display:none!important}
@@ -374,11 +379,10 @@ h2,h3,.kick{break-after:avoid}
   <a class="nav-cta" href="#contact">ご相談</a>
 </div></nav>
 <main id="kit"></main>
-<div class="sig" aria-hidden="true"><i></i><b>ゆう太郎【motoblog】</b><span>Media Kit</span></div>
 <p class="foot" id="foot"></p>
 
 <!--KIT-DATA-START-->
-<script type="application/json" id="kit-data">{"updated":"2026-12-08","subs":1000,"totalViews":372263,"videos":88,"month":"2026-10","monthLong":26575,"avgViews":5508,"medViews":4313,"avgN":21,"avgSince":"2026-04-11","audience":{"period":"2026年8〜10月","male":99.7,"ages":[["18〜24歳",1.9],["25〜34歳",13.4],["35〜44歳",14.5],["45〜54歳",31.1],["55〜64歳",32.8],["65歳〜",6.5]]},"reviews":[{"cat":"装備","title":"TT&CO トゥーカッター（ヘルメット）1年レビュー","id":"afT4R7_UEqA","views":5656,"comments":22,"date":"2026-10-24"},{"cat":"長期レビュー","title":"R nineT Scrambler 半年レビュー","id":"KFkw1gNCpBE","views":14012,"comments":33,"date":"2026-10-17"},{"cat":"装備","title":"GRエクスプロア（スマホホルダー）レビュー","id":"t1mjI6HBQSY","views":2095,"comments":4,"date":"2026-10-03"},{"cat":"維持費・実測","title":"R nineT 消耗品交換費用と油温","id":"cWQr-VbBq2I","views":15527,"comments":62,"date":"2026-07-11"},{"cat":"長期レビュー","title":"GB350 2年半レビュー","id":"d2NeEP2gJLY","views":11102,"comments":12,"date":"2026-03-21"},{"cat":"DIY取付","title":"GB350 スプロケット交換","id":"uy-Uwjk5mlc","views":37411,"comments":21,"date":"2024-04-29"},{"cat":"DIY取付","title":"GB350 セパハン交換（カフェレーサーカスタム）","id":"o2md4Mi83D4","views":34087,"comments":44,"date":"2024-01-07"}],"instagram":{"handle":"yutaro_motoblog","followers":null},"contact":"motoblog.yutaro@gmail.com","photos":[{"src":"img/g12.jpg","w":1100,"h":1654,"s":"紅葉"},{"src":"img/g14.jpg","w":1100,"h":733,"s":"紅葉"},{"src":"img/g13.jpg","w":1100,"h":619,"s":"紅葉"},{"src":"img/g4.jpg","w":1100,"h":1654,"s":"森"},{"src":"img/g1.jpg","w":1100,"h":550,"s":"森"},{"src":"img/g8.jpg","w":1100,"h":688,"s":"森"},{"src":"img/g3.jpg","w":1100,"h":733,"s":"森"},{"src":"img/g9.jpg","w":1100,"h":1650,"s":"森"},{"src":"img/g10.jpg","w":1100,"h":731,"s":"装備"},{"src":"img/g11.jpg","w":1100,"h":731,"s":"装備"},{"src":"img/g5.jpg","w":1100,"h":688,"s":"建物"},{"src":"img/g7.jpg","w":1100,"h":688,"s":"山"},{"src":"img/g6.jpg","w":1100,"h":688,"s":"空"},{"src":"img/g2.jpg","w":1100,"h":619,"s":"森"},{"src":"img/p_gloves.jpg","w":1400,"h":787,"s":"装備"},{"src":"img/p_fuji.jpg","w":933,"h":1400,"s":"山"},{"src":"img/p_engine.jpg","w":1400,"h":933,"s":"細部"}],"x":{"handle":"yutaroMotoBlog","followers":333},"voices":[{"text":"元GB350乗りの方視点でのレビューはめちゃくちゃ参考になります！","from":"R nineT 半年レビュー ／ 購入を検討中の視聴者"},{"text":"実情がわかってとても良かったです。お金貯めてしっかりと計画します","from":"消耗品交換費用と油温 ／ 購入を検討中の視聴者"},{"text":"めちゃくちゃカッコいい！…この木々が似合いますなぁ","from":"R nineT 半年レビュー ／ 視聴者"},{"text":"編集とかキレイだし気に入ってもらえると思う","from":"R nineT 半年レビュー ／ 視聴者"}],"growth":{"period":"2026年8〜10月","net":188,"prevNet":89},"cases":[{"kind":"long","label":"長く見られる","id":"uy-Uwjk5mlc","title":"GB350 スプロケット交換（2024年4月公開）","views":37411,"recent28":1507,"note":"公開から2年以上たった今も見られ続けています。紹介した商品が、何年も目に触れ続けます。"},{"kind":"talk","label":"会話が生まれる","id":"cWQr-VbBq2I","title":"R nineT 消耗品交換費用と油温（2026年7月公開）","views":15527,"comments":62,"note":"コメント欄で、オーナー同士が費用や対策を教え合う場になりました。"},{"kind":"fast","label":"新作の初速","id":"KFkw1gNCpBE","title":"R nineT Scrambler 半年レビュー（2026年10月公開）","views":10708,"span":"公開2週間","note":"公開から2週間で1万回を超え、登録者も31人増えました。"}]}</script>
+<script type="application/json" id="kit-data">{"updated":"2026-12-08","subs":1000,"totalViews":372263,"videos":88,"month":"2026-10","monthLong":26575,"avgViews":5508,"medViews":4313,"avgN":21,"avgSince":"2026-04-11","audience":{"period":"2026年8〜10月","male":99.7,"ages":[["18〜24歳",1.9],["25〜34歳",13.4],["35〜44歳",14.5],["45〜54歳",31.1],["55〜64歳",32.8],["65歳〜",6.5]]},"reviews":[{"cat":"装備","title":"TT&CO トゥーカッター（ヘルメット）1年レビュー","id":"afT4R7_UEqA","views":5656,"comments":22,"date":"2026-10-24","vc":11},{"cat":"長期レビュー","title":"R nineT Scrambler 半年レビュー","id":"KFkw1gNCpBE","views":14012,"comments":33,"date":"2026-10-17","vc":16},{"cat":"装備","title":"GRエクスプロア（スマホホルダー）レビュー","id":"t1mjI6HBQSY","views":2095,"comments":4,"date":"2026-10-03","vc":2},{"cat":"維持費・実測","title":"R nineT 消耗品交換費用と油温","id":"cWQr-VbBq2I","views":15527,"comments":62,"date":"2026-07-11","vc":31},{"cat":"長期レビュー","title":"GB350 2年半レビュー","id":"d2NeEP2gJLY","views":11102,"comments":12,"date":"2026-03-21","vc":6},{"cat":"DIY取付","title":"GB350 スプロケット交換","id":"uy-Uwjk5mlc","views":37411,"comments":21,"date":"2024-04-29","vc":14},{"cat":"DIY取付","title":"GB350 セパハン交換（カフェレーサーカスタム）","id":"o2md4Mi83D4","views":34087,"comments":44,"date":"2024-01-07","vc":26}],"instagram":{"handle":"yutaro_motoblog","followers":null},"contact":"motoblog.yutaro@gmail.com","photos":[{"src":"img/g12.jpg","w":1100,"h":1654,"s":"紅葉"},{"src":"img/g14.jpg","w":1100,"h":733,"s":"紅葉"},{"src":"img/g13.jpg","w":1100,"h":619,"s":"紅葉"},{"src":"img/g4.jpg","w":1100,"h":1654,"s":"森"},{"src":"img/g1.jpg","w":1100,"h":550,"s":"森"},{"src":"img/g8.jpg","w":1100,"h":688,"s":"森"},{"src":"img/g3.jpg","w":1100,"h":733,"s":"森"},{"src":"img/g9.jpg","w":1100,"h":1650,"s":"森"},{"src":"img/g10.jpg","w":1100,"h":731,"s":"装備"},{"src":"img/g11.jpg","w":1100,"h":731,"s":"装備"},{"src":"img/g5.jpg","w":1100,"h":688,"s":"建物"},{"src":"img/g7.jpg","w":1100,"h":688,"s":"山"},{"src":"img/g6.jpg","w":1100,"h":688,"s":"空"},{"src":"img/g2.jpg","w":1100,"h":619,"s":"森"},{"src":"img/p_gloves.jpg","w":1400,"h":787,"s":"装備"},{"src":"img/p_fuji.jpg","w":933,"h":1400,"s":"山"},{"src":"img/p_engine.jpg","w":1400,"h":933,"s":"細部"}],"x":{"handle":"yutaroMotoBlog","followers":333},"voices":[{"text":"元GB350乗りの方視点でのレビューはめちゃくちゃ参考になります！","from":"R nineT 半年レビュー ／ 購入を検討中の視聴者"},{"text":"実情がわかってとても良かったです。お金貯めてしっかりと計画します","from":"消耗品交換費用と油温 ／ 購入を検討中の視聴者"},{"text":"めちゃくちゃカッコいい！…この木々が似合いますなぁ","from":"R nineT 半年レビュー ／ 視聴者"},{"text":"編集とかキレイだし気に入ってもらえると思う","from":"R nineT 半年レビュー ／ 視聴者"}],"growth":{"period":"2026年8〜10月","net":188,"prevNet":89},"cases":[{"kind":"long","label":"長く見られる","id":"uy-Uwjk5mlc","title":"GB350 スプロケット交換（2024年4月公開）","views":37411,"recent28":1507,"note":"公開から2年以上たった今も見られ続けています。紹介した商品が、何年も目に触れ続けます。"},{"kind":"talk","label":"会話が生まれる","id":"cWQr-VbBq2I","title":"R nineT 消耗品交換費用と油温（2026年7月公開）","views":15527,"comments":62,"note":"コメント欄で、オーナー同士が費用や対策を教え合う場になりました。"},{"kind":"fast","label":"新作の初速","id":"KFkw1gNCpBE","title":"R nineT Scrambler 半年レビュー（2026年10月公開）","views":10708,"span":"公開2週間","note":"公開から2週間で1万回を超え、登録者も31人増えました。"}]}</script>
 <!--KIT-DATA-END-->
 
 <script>
@@ -393,7 +397,7 @@ function im(src,alt,w,h,cls,eager){return '<img'+(cls?' class="'+cls+'"':'')+' s
 var a=D.audience||{},ages=a.ages||[],maxA=Math.max.apply(null,ages.map(function(x){return x[1]}).concat([1]));
 var core=0,young=0;ages.forEach(function(x){if(/^(45|55)/.test(x[0]))core+=x[1];if(/^(25|35)/.test(x[0]))young+=x[1]});core=Math.round(core*10)/10;young=Math.round(young*10)/10;
 var ig=D.instagram||{},xx=D.x||{},gr=D.growth||{};
-var cs=(D.reviews||[]).filter(function(r){return typeof r.comments==="number"}),avgC=cs.length>=3?Math.round(cs.reduce(function(s,r){return s+r.comments},0)/cs.length):null;
+var cs=(D.reviews||[]).filter(function(r){return typeof r.vc==="number"}),avgC=cs.length>=3?Math.round(cs.reduce(function(s,r){return s+r.vc},0)/cs.length):null;
 var longV=0;(D.reviews||[]).forEach(function(r){if(r.id==="uy-Uwjk5mlc")longV=r.views||0});
 var small=D.subs<1000;
 var h='';
@@ -401,8 +405,8 @@ var h='';
 /* 最初の画面 */
 h+='<header class="hero" id="top"><div class="hero-ph">'+im("img/hero.jpg","円い天窓の下に停めた BMW R nineT Scrambler と、またがるライダー",1800,1012,"",true)+'<span class="chip">BMW R nineT Scrambler</span></div>';
 h+='<div class="hero-tx"><span class="kick">Media Kit</span>';
-h+='<h1><span class="nb">装備を自分で選ぶ</span><span class="nb">大人のライダーに、</span><span class="nb">使い込んだ本音で</span><span class="nb">届けます。</span></h1>';
-h+='<p><b>ゆう太郎【motoblog】</b>は、<span class="nb">BMW R nineT Scrambler</span> で関東・甲信を走るモトブログです。半年・1年と使ってからのレビューと、写真で商品をご紹介します。</p>';
+h+='<h1><span class="nb">装備を自分で選ぶ</span><span class="nb">大人のライダーに、</span><span class="nb">使ってわかった本音で</span><span class="nb">届けます。</span></h1>';
+h+='<p><b>ゆう太郎【motoblog】</b>は、埼玉県在住のモトブロガーです。<span class="nb">BMW R nineT Scrambler</span> で走りながら、実際に使って確かめたレビューと写真で、商品をご紹介します。</p>';
 h+='<div class="btns"><a class="btn" href="#contact">お仕事のご相談はこちら</a><button type="button" class="btn2 pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>PDFで保存</button></div></div></header>';
 
 /* 数字の帯 */
@@ -418,8 +422,8 @@ h+='</div></section>';
 h+='<section class="sec" id="about"><div class="wrap about">';
 h+='<div class="about-ph rv">'+im("img/p_rider.jpg","森の中で R nineT Scrambler にまたがるライダー",1800,1013)+'</div>';
 h+='<div class="rv"><span class="kick">About</span><h2 class="h2"><span class="nb">2台を乗り継いだ</span><span class="nb">オーナーの目線で</span></h2>';
-h+='<p class="lead">30代・会社員。GB350に2年半乗り、2026年から<span class="nb">R nineT Scrambler</span>に乗っています。休日は関東・甲信を走り、写真を撮っています。</p>';
-h+='<div class="bikes"><div class="bike">'+im("img/p_fuji.jpg","富士山を背にした GB350",933,1400)+'<b>HONDA GB350</b><span>2年半</span></div><div class="bike">'+im("img/g6.jpg","まっすぐな道に停めた R nineT Scrambler",1100,688)+'<b>BMW R nineT Scrambler</b><span>2026年〜</span></div></div>';
+h+='<p class="lead">30代・会社員。GB350に2年半乗り、2026年から<span class="nb">R nineT Scrambler</span>に乗っています。休日はツーリングに出かけ、写真を撮っています。</p>';
+h+='<div class="bikes"><div class="bike">'+im("img/p_fuji.jpg","富士山を背にした GB350",933,1400,"pf")+'<b>HONDA GB350</b><span>2年半</span></div><div class="bike">'+im("img/g6.jpg","まっすぐな道に停めた R nineT Scrambler",1100,688,"pr")+'<b>BMW R nineT Scrambler</b><span>2026年〜</span></div></div>';
 h+='<ul class="spec"><li><span>カメラ</span>FUJIFILM X-T5</li><li><span>拠点</span>埼玉</li><li><span>発信</span>YouTube・X・Instagram</li></ul>';
 h+='</div></div></section>';
 
@@ -435,9 +439,9 @@ h+='</div></section>';
 /* 強み */
 h+='<section class="sec" id="strengths"><div class="wrap">';
 h+='<div class="rv"><span class="kick">Strengths</span><h2 class="h2"><span class="nb">選ばれる理由は、</span><span class="nb">本音と写真と会話です</span></h2></div><div class="why">';
-h+='<article class="wc rv">'+im("img/p_tank.jpg","R nineT Scrambler のタンクとハンドルまわり",1400,788)+'<div class="wb"><span class="k">Honest</span><h3>使い込んでから話す</h3><p>半年・1年使ってから、良い点も気になる点も正直に。購入を考えている人が「参考になった」と残してくれるレビューです。</p></div></article>';
-h+='<article class="wc rv">'+im("img/g10.jpg","ブラウンのシートに置いたヘルメット",1100,731)+'<div class="wb"><span class="k">Photograph</span><h3>写真で魅せる</h3><p>FUJIFILM X-T5と単焦点レンズで撮影。動画の最後に毎回写真を公開しています。商品を着た姿・使う姿で美しく残せます。</p></div></article>';
-h+='<article class="wc rv"><div class="wc-num" aria-hidden="true">'+(avgC?'<b>'+avgC+'<small>件</small></b><span>レビュー動画1本あたりの<br>平均コメント数</span>':'<b class="en">Comments</b>')+'</div><div class="wb"><span class="k">Community</span><h3>コメントが濃い</h3><p>'+(avgC?'':'レビュー動画にはコメントが多く届きます。')+'車種オーナーからの長い体験談が集まり、一つずつ返信しています。紹介した商品について、見ている人との会話が続きます。</p></div></article>';
+h+='<article class="wc rv">'+im("img/p_tank.jpg","R nineT Scrambler のタンクとハンドルまわり",1400,788)+'<div class="wb"><span class="k">Honest</span><h3>使ってから話す</h3><p>実際に使ってから、良い点も気になる点も正直に。購入を考えている人が「参考になった」と残してくれるレビューです。</p></div></article>';
+h+='<article class="wc rv">'+im("img/g10.jpg","ブラウンのシートに置いたヘルメット",1100,731)+'<div class="wb"><span class="k">Photograph</span><h3>写真で魅せる</h3><p>FUJIFILM X-T5で撮影し、動画の最後に写真を載せることもよくあります。商品を着た姿・使う姿で美しく残せます。</p></div></article>';
+h+='<article class="wc rv"><div class="wc-num" aria-hidden="true">'+(avgC?'<b>'+avgC+'<small>件</small></b><span>視聴者からの<br>平均コメント数</span>':'<b class="en">Comments</b>')+'</div><div class="wb"><span class="k">Community</span><h3>コメントが濃い</h3><p>'+(avgC?'':'レビュー動画にはコメントが多く届きます。')+'車種オーナーからの長い体験談が集まり、一つずつ返信しています。紹介した商品について、見ている人との会話が続きます。</p></div></article>';
 h+='</div><div class="honest rv"><b>'+(small?'正直にお伝えすること':'長く見られる動画づくり')+'</b><p>'+(small?'登録者はまだ1,000人に届いていない、小さなチャンネルです。その代わり、':'')+'1本ずつ時間をかけて作り、検索から長く見られる動画にしています。'+(longV?'2024年に公開した取り付け動画は、今も見られ続けて'+(Math.floor(longV/1000)/10)+'万回を超えています。':'')+'</p></div>';
 h+='</div></section>';
 
@@ -448,11 +452,10 @@ if(D.photos&&D.photos.length){h+='<section class="sec alt" id="gallery"><div cla
 h+='<section class="sec" id="menu"><div class="wrap">';
 h+='<div class="rv"><span class="kick">Menu</span><h2 class="h2"><span class="nb">動画・写真・商品モデル・SNSで、</span><span class="nb">お手伝いできます</span></h2></div>';
 h+='<div class="menu-g"><figure class="menu-ph rv" style="margin:0">'+im("img/p_gloves.jpg","ジャケットとグローブを着用した上半身の写真",1400,787)+'<figcaption>着用写真の作例（顔は写しません）</figcaption></figure><ul class="mlist rv">';
-h+='<li><b>長期使用レビュー動画</b><p>数か月しっかり使ってから、良い点・気になる点を正直にお伝えします。</p></li>';
+h+='<li><b>使用レビュー動画</b><p>実際に使ってから、良い点・気になる点を正直にお伝えします。ご希望があれば、長く使ったあとのレビューもお届けします。</p></li>';
 h+='<li><b>取り付け・使い方の動画</b><p>DIYでの取り付けを、工具・手順・かかった時間まで丁寧に。</p></li>';
-h+='<li><b>着用・使用写真の撮影</b><p>R nineTと合わせた、クラシックな雰囲気の写真をお渡しすることもできます。</p></li>';
-h+='<li><b>X・Instagramでの写真投稿</b><p>撮影した写真と一緒に、SNSでもご紹介します。</p></li>';
-h+='<li><b>商品モデル<span class="tag">顔出しなし</span></b><p>ウェア・ヘルメット・グローブ・ブーツなどを私が着用し、R nineTと一緒に撮影します。撮影した写真は、企業様の広告・SNS・ECサイトでもお使いいただけます。</p></li>';
+h+='<li><b>使用写真の撮影・SNS投稿</b><p>R nineTと合わせたクラシックな雰囲気の写真をお渡しでき、X・Instagramでもご紹介します。</p></li>';
+h+='<li><b>商品モデル<span class="tag">顔出しなし</span></b><p>ウェア・ヘルメット・グローブ・ブーツなどを私が着用し、R nineTと一緒に撮影します。写真は企業様の広告・SNS・ECサイトでもお使いいただけます。</p></li>';
 h+='</ul></div></div></section>';
 
 /* 流れ */
@@ -460,10 +463,10 @@ h+='<section class="sec alt" id="flow"><div class="wrap">';
 h+='<div class="rv"><span class="kick">Flow</span><h2 class="h2"><span class="nb">4ステップで、</span><span class="nb">公開後の反応まで</span><span class="nb">お伝えします</span></h2></div><ol class="flow">';
 h+='<li class="fl rv"><span class="n">1</span><b>メールでご相談</b><p>商品と、公開したい時期をお知らせください。</p></li>';
 h+='<li class="fl rv"><span class="n">2</span><b>実際に使う</b><p>ツーリングや普段使いで、じっくり試します。</p></li>';
-h+='<li class="fl rv"><span class="n">3</span><b>動画・写真を公開</b><p>事実関係をご確認いただいてから、PR表記をつけて公開します。</p></li>';
+h+='<li class="fl rv"><span class="n">3</span><b>動画・写真を公開</b><p>公開前に内容をご確認いただき、PR表記をつけて公開します。</p></li>';
 h+='<li class="fl rv"><span class="n">4</span><b>結果のご報告</b><p>再生数・コメントなど、公開後の反応をお伝えします。</p></li>';
 h+='</ol><div class="terms rv"><div><h3>ご依頼について</h3><p class="pr">提供品・ご依頼の動画には、必ず<b class="nb">PR（プロモーションを含む）</b>を表示します。内容は正直なレビューとしてお伝えするので、見ている人の信頼を損ないません。</p></div><ul>';
-h+='<li>商品レビューは、商品のご提供のみでもご相談いただけます。</li><li>商品モデル（顔出しなし）の撮影など有償のご依頼は、内容をうかがってからお見積りします。</li><li>使う期間や公開の時期は、商品に合わせて一緒に決めましょう。</li><li>撮影した写真は、企業様の広告・SNS・ECサイトでもお使いいただけます。</li><li>公開前に動画をお送りするので、商品名や仕様など事実の確認をお願いします。感想は、使ってみて感じたことをそのままお伝えします。</li>';
+h+='<li>商品レビューは、商品のご提供のみでもご相談いただけます。</li><li>商品モデル（顔出しなし）の撮影など有償のご依頼は、内容をうかがってからお見積りします。</li><li>使う期間や公開の時期は、商品に合わせて一緒に決めましょう。</li><li>公開前のご確認は、商品名や仕様などの事実についてお願いしています。感想は、使って感じたことをそのままお伝えします。</li>';
 h+='</ul></div></div></section>';
 
 /* 連絡先 */
@@ -478,7 +481,7 @@ h+='</div></div></footer>';
 document.getElementById("kit").innerHTML=h;
 
 /* 写真：場面（s）が同じ写真が隣に並ばないように並べる */
-var LIMIT=9,showAll=false,all=[];
+var LIMIT=6,showAll=false,all=[];
 function seq(){var g={},order=[];(D.photos||[]).forEach(function(p){var t=(p&&p.s)||"";if(!g[t]){g[t]=[];order.push(t)}g[t].push(p)});var out=[],more=true;while(more){more=false;order.forEach(function(t){if(g[t].length){out.push(g[t].shift());more=true}})}return out}
 function lay(force){var box=document.getElementById("photos");if(!box)return;var c=window.innerWidth>=640?3:2;if(!force&&box.dataset.n==String(c))return;box.dataset.n=c;
   all=seq();var list=showAll?all.slice():all.slice(0,LIMIT),cols=[],hs=[],last=[];box.innerHTML="";for(var i=0;i<c;i++){var d=document.createElement("div");d.className="col";box.appendChild(d);cols.push(d);hs.push(0);last.push(null)}
