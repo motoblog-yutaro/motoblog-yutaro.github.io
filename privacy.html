@@ -1,76 +1,77 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="ja" data-theme="light">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<script>/* ご依頼の案内ページで選んだ明るさを、描く前に合わせる */(()=>{const r=document.documentElement,m=matchMedia('(prefers-color-scheme:dark)'),os=()=>{r.dataset.os=m.matches?'dark':'light'};os();if(m.addEventListener)m.addEventListener('change',os);try{r.dataset.theme=localStorage.getItem('kit-theme')||'light'}catch(e){}})()</script>
 <title>プライバシーポリシー｜ゆう太郎【motoblog】</title>
-<meta name="description" content="ゆう太郎【motoblog】が使う YouTube 用の自作ツール（moto-shorts）のプライバシーポリシーです。">
-<meta name="color-scheme" content="light dark">
+<meta name="description" content="ゆう太郎【motoblog】が使う YouTube 用の自作ツール（moto-shorts）と、ご依頼の案内ページのプライバシーポリシーです。">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@700&amp;family=Zen+Kaku+Gothic+New:wght@500;700&amp;display=swap">
 <style>
-:root{
-  --bg:#F3EFE6; --paper:#FAF7F1; --ink:#1B1C18; --muted:#5F5C52; --line:#DDD6C8;
-  --olive:#3F4A2A; --olive-soft:#E4E5D6; --brown:#8A5530;
-}
-@media (prefers-color-scheme: dark){
-  :root{ --bg:#161712; --paper:#1F201A; --ink:#EFEBE0; --muted:#B4B0A3; --line:#34352C;
-         --olive:#B9C79A; --olive-soft:#2A2F1F; --brown:#D9A47A; }
-}
+/* 色・書体は、ご依頼の案内ページ（index.html）と同じ。白・黒・深い緑・金の細線 */
+:root{color-scheme:light;--bg:#FFFFFF;--card:#FFFFFF;--well:#F1F3F3;--ink:#111315;--ink2:#474C53;--hair:rgba(17,19,21,.13);--main-ink:#17503A;--gold:#B08D4A;
+  --raised:inset 0 1px 0 rgba(255,255,255,.95),0 0 0 1px rgba(17,19,21,.07),0 2px 3px rgba(17,19,21,.05),0 14px 24px -12px rgba(17,19,21,.16),0 44px 60px -30px rgba(17,19,21,.20);
+  --serif:"Shippori Mincho B1","Toppan Bunkyu Midashi Mincho","Hiragino Mincho ProN","Yu Mincho","YuMincho",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Meiryo",sans-serif}
+:root[data-theme=dark],:root[data-theme=auto][data-os=dark]{color-scheme:dark;--bg:#131416;--card:#232528;--well:#0D0E10;--ink:#F4F5F6;--ink2:#C9CDD3;--hair:rgba(255,255,255,.14);--main-ink:#8FC5A3;--gold:#C9A862;
+  --raised:inset 0 1px 0 rgba(255,255,255,.12),0 0 0 1px rgba(255,255,255,.07),0 2px 3px rgba(0,0,0,.4),0 14px 24px -12px rgba(0,0,0,.6),0 44px 60px -30px rgba(0,0,0,.6)}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);
-  font-family:"Zen Kaku Gothic New",system-ui,sans-serif;font-size:16px;line-height:1.9;}
-.wrap{max-width:720px;margin:0 auto;padding:56px 20px 72px}
-.back{display:inline-block;color:var(--muted);text-decoration:none;font-size:14px;margin-bottom:28px}
-.back:hover{color:var(--olive)}
-.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:36px 28px;
-  box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 1px 2px rgba(27,28,24,.05),0 12px 32px -12px rgba(27,28,24,.18);}
-.kicker{font-size:12px;letter-spacing:.18em;color:var(--brown);font-weight:700;margin:0 0 6px}
-h1{font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:clamp(26px,6vw,34px);line-height:1.4;margin:0 0 8px}
-.date{color:var(--muted);font-size:14px;margin:0 0 28px}
-h2{font-family:"Shippori Mincho B1",serif;font-weight:700;font-size:19px;margin:32px 0 8px;color:var(--olive)}
-p,li{margin:0 0 10px}
-ul{padding-left:1.3em;margin:0 0 10px}
-.lead{background:var(--olive-soft);border-radius:12px;padding:16px 18px;margin:0 0 8px}
-a{color:var(--olive);text-underline-offset:3px}
-footer{text-align:center;color:var(--muted);font-size:13px;margin-top:36px}
-@media (max-width:480px){ .wrap{padding:32px 14px 56px} .card{padding:28px 20px;border-radius:16px} }
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.75 var(--sans);-webkit-font-smoothing:antialiased;overflow-wrap:break-word;line-break:strict;word-break:auto-phrase;text-autospace:normal;text-spacing-trim:trim-start}
+.wrap{width:min(720px,100% - 40px);margin:0 auto;padding:24px 0 calc(56px + env(safe-area-inset-bottom))}
+.back{display:inline-flex;align-items:center;min-height:44px;margin-bottom:12px;color:var(--ink);font-weight:700;text-underline-offset:5px;text-decoration-thickness:1px}
+.card{background:var(--card);border-radius:22px;padding:clamp(24px,5vw,48px);box-shadow:var(--raised)}
+h1,h2{font-family:var(--serif);font-weight:700;line-height:1.4;letter-spacing:.02em;font-feature-settings:"palt";text-wrap:balance}
+h1{font-size:clamp(28px,5vw,40px);margin:0 0 4px}
+h2{font-size:20px;margin:32px 0 6px}
+p,li{margin:0 0 8px;text-wrap:pretty;word-break:keep-all}/* 文節の切れ目の <wbr> で折る（Safari 用） */
+ul{padding-left:1.3em;margin:0 0 8px}
+.date{color:var(--ink2);font-size:14px;margin:0 0 20px;padding-bottom:20px;border-bottom:1px solid var(--gold)}
+.lead{background:var(--well);border-radius:12px;padding:16px;margin:0 0 8px}
+a{color:var(--main-ink);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--main-ink);outline-offset:2px;border-radius:4px}
+footer{color:var(--ink2);font-size:14px;margin-top:32px}
 </style>
 </head>
 <body>
 <main class="wrap">
-  <a class="back" href="./">← 媒体資料へ戻る</a>
+  <a class="back" href="./">ご依頼の案内へ戻る</a>
   <article class="card">
-    <p class="kicker">PRIVACY POLICY</p>
     <h1>プライバシーポリシー</h1>
-    <p class="date">制定：2026年12月8日</p>
+    <p class="date"><span style="display:inline-block;margin-right:1em">制定：2026年12月8日</span><span style="display:inline-block">更新：2026年12月27日</span></p>
 
-    <p class="lead">このページは、YouTube チャンネル「ゆう太郎【motoblog】」の運営者が自分で作り、自分だけで使っている YouTube 用ツール（Google 上の名前：moto-shorts）についての説明です。ほかの方が使うためのサービスではありません。</p>
+    <p class="lead">このページは、<wbr>YouTube チャンネル<wbr>「ゆう太郎【motoblog】」の<wbr>運営者が<wbr>自分で<wbr>作り、<wbr>自分だけで<wbr>使っている <wbr>YouTube&nbsp;用<wbr>ツール<wbr>（Google&nbsp;上の<wbr>名前：<span style="white-space:nowrap">moto-shorts</span>）に<wbr>ついての<wbr>説明です。<wbr>ほかの<wbr>方が<wbr>使う<wbr>ための<wbr>サービスでは<wbr>ありません。</p>
 
     <h2>何に使うか</h2>
     <ul>
-      <li>運営者自身のチャンネルへの動画のアップロードと、タイトル・説明文などの設定</li>
-      <li>運営者自身のチャンネルの数字（再生回数・総再生時間・登録者の増減・表示回数・クリック率など）を読み、動画づくりの振り返りに使うこと</li>
+      <li>運営者<wbr>自身の<wbr>チャンネルへの<wbr>動画の<wbr>アップロードと、<wbr>タイトル・<wbr>説明文などの<wbr>設定</li>
+      <li>運営者<wbr>自身の<wbr>チャンネルの<wbr>数字<wbr>（再生回数・<wbr>総再生時間・<wbr>登録者の<wbr>増減・<wbr>表示回数・<wbr>クリック率など）を<wbr>読み、<wbr>動画づくりの<wbr>振り返りに<wbr>使うこと</li>
     </ul>
 
     <h2>扱う情報</h2>
-    <p>Google の許可画面で運営者が許可した範囲の、運営者自身の YouTube チャンネルの情報だけを扱います。視聴者の方やほかのチャンネルの個人情報は集めません。</p>
+    <p>Google&nbsp;の<wbr>許可画面で<wbr>運営者が<wbr>許可した<wbr>範囲の、<wbr>運営者<wbr>自身の <wbr>YouTube <wbr>チャンネルの<wbr>情報だけを<wbr>扱います。<wbr>視聴者の<wbr>方や<wbr>ほかの<wbr>チャンネルの<wbr>個人情報は<wbr>集めません。</p>
 
     <h2>保存する場所</h2>
-    <p>取得した数字は、運営者のパソコンと、運営者だけが見られる非公開の保存場所に置きます。ログインのための情報も同じく非公開の場所に保管し、公開しません。</p>
+    <p>取得した<wbr>数字は、<wbr>運営者の<wbr>パソコンと、<wbr>運営者だけが<wbr>見られる<wbr>非公開の<wbr>保存場所に<wbr>置きます。<wbr>ログインの<wbr>ための<wbr>情報も<wbr>同じく<wbr>非公開の<wbr>場所に<wbr>保管し、<wbr>公開しません。</p>
 
     <h2>第三者への提供</h2>
-    <p>取得した情報を売ったり、第三者へ渡したりしません。広告に使うこともありません。</p>
+    <p>取得した<wbr>情報を<wbr>売ったり、<wbr>第三者へ<wbr>渡したり<wbr>しません。<wbr>広告に<wbr>使うことも<wbr>ありません。再生数や視聴者の割合など、集計した数字だけは、ご依頼の案内ページに載せています。</p>
 
-    <h2>Google のデータの扱い</h2>
-    <p>このツールが Google の API から受け取った情報の使い方は、<a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API サービスのユーザーデータに関するポリシー</a>（限定使用の要件を含む）に従います。YouTube の情報は <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube 利用規約</a> と <a href="https://policies.google.com/privacy" rel="noopener">Google プライバシーポリシー</a> のもとで扱われます。</p>
+    <h2>ご依頼の案内ページ</h2>
+    <p>ご依頼の<wbr>案内ページの<wbr>「相談メール」の<wbr>欄に<wbr>書いた<wbr>内容は、<wbr>見ている<wbr>方の<wbr>端末の<wbr>中だけで<wbr>使います。<wbr>このページから<wbr>運営者へ<wbr>送ることは<wbr>なく、<wbr>書きかけは<wbr>タブを<wbr>閉じると<wbr>消えます。<wbr>メールを<wbr>開く<wbr>ボタンを<wbr>押すと、<wbr>選んだ<wbr>メール<wbr>（メールアプリ・<wbr>Gmail・<wbr>Outlook）の<wbr>画面に、<wbr>書いた<wbr>内容が<wbr>入ります。<wbr>届いた<wbr>メールは、<wbr>お返事と<wbr>ご依頼の<wbr>相談だけに<wbr>使います。</p>
+    <p>書体は <wbr>Google Fonts&nbsp;から、<wbr>動画の<wbr>全編は、<wbr>押した<wbr>ときに <wbr>YouTube&nbsp;から<wbr>読み込みます。<wbr>アクセス解析や<wbr>広告の<wbr>仕組みは<wbr>入れて<wbr>いません。</p>
+
+    <h2>Google&nbsp;のデータの扱い</h2>
+    <p>このツールが <wbr>Google&nbsp;の <wbr>API&nbsp;から<wbr>受け取った<wbr>情報の<wbr>使い方は、<a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API <wbr>サービスの<wbr>ユーザーデータに<wbr>関する<wbr>ポリシー</a>（限定使用の<wbr>要件を<wbr>含む）に<wbr>従います。<wbr>YouTube&nbsp;の<wbr>情報は <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube <wbr>利用規約</a>&nbsp;と <a href="https://policies.google.com/privacy" rel="noopener">Google <wbr>プライバシー<wbr>ポリシー</a>&nbsp;の<wbr>もとで<wbr>扱われます。</p>
 
     <h2>許可の取り消し</h2>
-    <p>許可は <a href="https://myaccount.google.com/permissions" rel="noopener">Google アカウントの「サードパーティ アクセス」</a> からいつでも取り消せます。</p>
+    <p>許可は <a href="https://myaccount.google.com/permissions" rel="noopener">Google <wbr>アカウントの<wbr>「サードパーティ <wbr>アクセス」</a> から<wbr>いつでも<wbr>取り消せます。</p>
 
     <h2>お問い合わせ</h2>
     <p><a href="mailto:motoblog.yutaro@gmail.com">motoblog.yutaro@gmail.com</a></p>
